@@ -1,48 +1,57 @@
-| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) | [critique by design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) | [final project I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) | [final project II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) | [final project III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) |
+[Home](https://imsh4ron.github.io/dataviz-portfolio/) · [Visualization Gallery](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) · [Critique & Redesign](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) · [Part I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) · [Part II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) · [Part III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three)
 
-# Sharon Yu's Data Visualization Portfolio
+# Sharon Yu
+### Data visualization · Analysis · Storytelling
 
-Welcome! This portfolio showcases my work in **Telling Stories with Data (94-870)** at Carnegie Mellon University.
+**Carnegie Mellon University | 94-870 Telling Stories with Data | Fall 2026**
 
-[View the published portfolio](https://imsh4ron.github.io/dataviz-portfolio/) · [GitHub repository](https://github.com/imSh4ron/dataviz-portfolio)
+I use data to ask useful questions, communicate evidence clearly, and help people make better decisions. This portfolio brings together my work on interactive dashboards, narrative visualization, and chart redesign.
+
+**[Explore my final interactive story →](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)**
+
+---
+
+## Featured story
+### [Is Your Data Job Offer a Good One?](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)
+
+**H-1B wages · U.S. metro areas · Data careers**
+
+Is a $95,000 Data Analyst offer in Pittsburgh competitive? My final project uses public H-1B wage filings and regional price data to examine how pay varies by employer, location, and role. It ends with an interactive salary checker so readers can compare their own offers with similar filings.
+
+| Explore the story | See how it was made |
+|:---|:---|
+| **[Open the published Shorthand story](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)** | [Part I — Concept and data](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) |
+| [Explore the visualization gallery](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) | [Part II — Storyboard and user research](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) |
+| | [Part III — Final design and reflection](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) |
+
+*Data note: LCA records are wage filings, not confirmed hires. Salary comparisons do not include bonuses, equity, or benefits.*
+
+---
+
+## Selected work
+
+| Project | What you'll find |
+|:---|:---|
+| **[Visualization gallery](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples)** | A curated set of employer, metro, and role comparisons, with charts and links to Tableau and the finished story |
+| **[Critique by Design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design)** | An evaluation and redesign of a Statista/YouGov visualization, from original chart through sketch, feedback, and revised chart |
+| **[Final project: Behind the scenes](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three)** | Audience, feedback, design choices, limitations, reflection, and references |
 
 ## About me
 
-Hi! I'm Sharon Yu, an M.S. student in Information Systems Management (Business Intelligence & Data Analytics) at CMU's Heinz College. Before coming to CMU, I studied Mathematics and Economics at Washington University in St. Louis.
+I'm an M.S. student in **Information Systems Management — Business Intelligence & Data Analytics** at Carnegie Mellon University's Heinz College. Before CMU, I studied Mathematics and Economics at Washington University in St. Louis.
 
-I'm interested in using data to understand how people behave and make decisions. I've found that analysis is only half the job — the other half is helping people understand and act on what the data says.
+I'm interested in the intersection of analytics and decision-making: finding an important question, selecting a useful comparison, and communicating what the evidence does—and does not—show.
 
-## Featured final project
+## Skills practiced
 
-### [Is Your Data Job Offer a Good One?](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)
+**Visualization:** Tableau, chart critique, visual hierarchy, interactive dashboards  
+**Analysis:** Python, data preparation, descriptive statistics, public data integration  
+**Communication:** Storyboarding, audience research, user feedback, narrative design, source attribution
 
-A data story for international students that uses public H-1B salary filings to explore how offered wages vary by employer, metro area, and job role. It ends with an interactive Tableau salary checker that helps readers put their own offers in context.
+---
 
-**[Read the final Shorthand story](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)**
+### Sources and acknowledgements
 
-Project process:
-[Part I — Concept and research](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) · [Part II — Storyboard and feedback](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) · [Part III — Final decisions and reflection](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three)
+Data sources, image credits, methodological limitations, and AI acknowledgements are documented on the individual project pages. Start with the [Part III references](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three).
 
-## Other course work
-
-Explore the coursework below, or use the navigation bar to jump directly to any page.
-
-### [Critique by Design: Which Animals Do Americans Think Are Wrong to Eat?](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design)
-
-My MakeoverMonday redesign of a Statista chart, including critique, sketch, peer feedback, and a final Tableau visualization.
-
-### [Data visualization examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples)
-
-Examples of employer, metro, and role comparisons, with direct links to the published charts and final data story.
-
-## What I practiced in this course
-
-- Choosing chart types to match the message and audience
-- Creating and embedding Tableau visualizations
-- Turning data analysis into a clear, accessible narrative
-- Using feedback to improve the final design
-- Acknowledging sources and limitations
-
-## Data and references
-
-The [final project writeup](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) links to the published story, methodology, and references, including U.S. Department of Labor LCA disclosure data and U.S. Bureau of Economic Analysis regional price data.
+[Back to top ↑](#sharon-yu) · [View the GitHub repository](https://github.com/imSh4ron/dataviz-portfolio)
