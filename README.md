@@ -1,45 +1,46 @@
-| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](dataviz-examples) | [critique by design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # Sharon Yu's Data Visualization Portfolio
-This is my public portfolio for **Telling Stories with Data (94-870)** at Carnegie Mellon University.
 
-- Web page URL: https://imsh4ron.github.io/dataviz-portfolio/
-- This repository: https://github.com/imSh4ron/dataviz-portfolio/
+Welcome! This portfolio showcases my work in **Telling Stories with Data (94-870)** at Carnegie Mellon University.
 
-# About me
+[View the published portfolio](https://imsh4ron.github.io/dataviz-portfolio/) · [GitHub repository](https://github.com/imSh4ron/dataviz-portfolio)
+
+## About me
+
 Hi! I'm Sharon Yu, an M.S. student in Information Systems Management (Business Intelligence & Data Analytics) at CMU's Heinz College. Before coming to CMU, I studied Mathematics and Economics at Washington University in St. Louis.
 
-I'm interested in using data to understand how people behave and make decisions, and I enjoy the moment when a messy dataset finally turns into a clear insight. I've found that the analysis is only half the job — the other half is helping people actually see and act on what the data says.
+I'm interested in using data to understand how people behave and make decisions. I've found that analysis is only half the job — the other half is helping people understand and act on what the data says.
 
-# What I hope to learn
-In this course, I hope to:
+## Featured final project
 
-1. Learn design principles for choosing the right chart for the right message
-2. Get comfortable with visualization tools like Tableau and Flourish, and embedding interactive work on the web
-3. Practice turning analysis into clear, persuasive stories for non-technical audiences
-4. Learn to critique and improve visualizations, including my own
+### [Is Your Data Job Offer a Good One?](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)
 
-After graduating, I plan to work as a data scientist or product/business analyst, where communicating insights clearly is a core part of the job.
+A data story for international students that uses public H-1B salary filings to explore how offered wages vary by employer, metro area, and job role. It ends with an interactive Tableau salary checker that helps readers put their own offers in context.
 
-# Portfolio
+**[Read the final Shorthand story](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)**
 
-## Data visualization examples
-[Data viz examples](dataviz-examples) — *coming soon*
+Project process:
+[Part I — Concept and research](final-project-part-one) · [Part II — Storyboard and feedback](final-project-part-two) · [Part III — Final decisions and reflection](final-project-part-three)
 
-## Critique by Design
-**[Critique by Design: Which Animals Do Americans Think Are Wrong to Eat?](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design)** — my MakeoverMonday 2024 Week 7 redesign of a Statista chart, with critique, sketch, peer feedback, and a final Tableau visualization.
+## Other course work
 
-## Workshop
-Coming soon.
+### [Critique by Design: Which Animals Do Americans Think Are Wrong to Eat?](critique-by-design)
 
-## Final project
-**Is Your Data Job Offer a Good One?** A data story for international students that uses public H-1B salary records to show how pay depends on the company, the city and the role.
+My MakeoverMonday redesign of a Statista chart, including critique, sketch, peer feedback, and a final Tableau visualization.
 
-- [Part I](final-project-part-one)
-- [Part II](final-project-part-two)
-- [Part III](final-project-part-three)
+### [Data visualization examples](dataviz-examples)
 
----
+A short guide to visualizations and design choices represented in this portfolio.
 
-## References
-_List any references you used here._
+## What I practiced in this course
+
+- Choosing chart types to match the message and audience
+- Creating and embedding Tableau visualizations
+- Turning data analysis into a clear, accessible narrative
+- Using feedback to improve the final design
+- Acknowledging sources and limitations
+
+## Data and references
+
+The [final project writeup](final-project-part-three) links to the published story, methodology, and references, including U.S. Department of Labor LCA disclosure data and U.S. Bureau of Economic Analysis regional price data.
