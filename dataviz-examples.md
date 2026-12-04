@@ -1,4 +1,4 @@
-| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) | [critique by design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) | [final project I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) | [final project II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) | [final project III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) |
 
 # Data visualization examples
 
