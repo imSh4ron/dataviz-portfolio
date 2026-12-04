@@ -1,4 +1,4 @@
-| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) | [critique by design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) | [final project I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) | [final project II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) | [final project III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) |
 
 # Final Project Part III: Is Your Data Job Offer a Good One?
 
@@ -35,8 +35,8 @@ Feedback helped me move from a set of salary comparisons toward a decision-suppo
 ## References and materials
 
 - [Published Shorthand story and its detailed sources](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)
-- [Part I: initial concept, data sources, and sketches](final-project-part-one)
-- [Part II: storyboard, draft visualizations, and user research](final-project-part-two)
+- [Part I: initial concept, data sources, and sketches](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one)
+- [Part II: storyboard, draft visualizations, and user research](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two)
 - [U.S. Department of Labor: OFLC disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance)
 - [U.S. Bureau of Economic Analysis: Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)
 - [U.S. Bureau of Labor Statistics: Occupational Employment and Wage Statistics](https://www.bls.gov/oes/)
