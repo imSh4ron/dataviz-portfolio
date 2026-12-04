@@ -45,7 +45,7 @@ Feedback helped me move from a set of salary comparisons toward a decision-suppo
 
 ## AI acknowledgement
 
-I chose the topic and story, checked the data, built the Tableau visualizations and salary checker, and conducted the research for this project. Claude (Anthropic) helped with data-cleaning scripts, the draft metro chart, implementation guidance for Tableau, and text/layout drafts for Shorthand. ChatGPT (OpenAI) helped review the final submission requirements and draft this Part III reflection. I reviewed the content and am responsible for its accuracy, citations, and final design.
+I chose the topic and story, checked the data, built the Tableau visualizations and salary checker, and conducted the research for this project. Claude (Anthropic) helped with data-cleaning scripts, the draft metro chart, implementation guidance for Tableau, and drafts for Shorthand. ChatGPT (OpenAI) helped review the final submission requirements. I reviewed all the content and am responsible for its accuracy, citations, and final design.
 
 ## Final thoughts
 
