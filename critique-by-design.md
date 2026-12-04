@@ -153,12 +153,12 @@ Overall, I tried to keep the original story while improving readability and maki
 
 - Statista. (2023). *One in Four Americans Say It's Wrong to Eat an Octopus.* [https://www.statista.com/chart/30299/us-survey-on-ethics-of-eating-animals/](https://www.statista.com/chart/30299/us-survey-on-ethics-of-eating-animals/)
 - MakeoverMonday. (2024). *2024 Week 7 submissions.* [https://makeovermonday.vercel.app/submissions/2024/7](https://makeovermonday.vercel.app/submissions/2024/7)
-- YouGov. (2023). *Vegetarianism and eating meat* survey, conducted April 5–7, 2023, 1,000 U.S. adult citizens. <!-- TODO: add link to the original YouGov survey PDF -->
+- YouGov. (2023). *Vegetarianism and eating meat* survey, conducted April 5–7, 2023, 1,000 U.S. adult citizens.
 - Few, S. (2017). *Data Visualization Effectiveness Profile.* Perceptual Edge. [http://www.perceptualedge.com/articles/visual_business_intelligence/data_visualization_effectiveness_profile.pdf](http://www.perceptualedge.com/articles/visual_business_intelligence/data_visualization_effectiveness_profile.pdf)
 - Berinato, S. (2016). *Good Charts: The HBR Guide to Making Smarter, More Persuasive Data Visualizations.* Harvard Business Review Press.
 
 ### AI Acknowledgment
 
-I used ChatGPT to help brainstorm design ideas, organize my critique, develop an initial Python graph wireframe. I created the final visualization in Tableau Public using the YouGov data.
+I used ChatGPT to help brainstorm design ideas, organize my critique, and develop an initial Python graph wireframe. I created the final visualization in Tableau Public using the YouGov data.
 
 [← Back to portfolio home](https://imsh4ron.github.io/dataviz-portfolio/)
