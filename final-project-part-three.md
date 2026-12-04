@@ -1,5 +1,7 @@
 | [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) | [critique by design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) | [final project I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) | [final project II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) | [final project III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) |
 
+[← Back to portfolio home](https://imsh4ron.github.io/dataviz-portfolio/)
+
 # Final Project Part III: Is Your Data Job Offer a Good One?
 
 ## The final data story
@@ -48,3 +50,6 @@ I chose the topic and story, checked the data, built the Tableau visualizations 
 ## Final thoughts
 
 My goal was to make a data story another student could actually use. I am pleased that the final work goes beyond reporting median salaries: it helps readers compare their own offers and understand the limits of the data. **The most important takeaway is to use salary data to start a better decision, not to treat one number as the whole answer.**
+
+
+[← Back to portfolio home](https://imsh4ron.github.io/dataviz-portfolio/)
