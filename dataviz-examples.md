@@ -1,37 +1,66 @@
-| [home page](https://imsh4ron.github.io/dataviz-portfolio/) | [data viz examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) | [critique by design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) | [final project I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) | [final project II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) | [final project III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three) |
+[Home](https://imsh4ron.github.io/dataviz-portfolio/) · [Visualization Gallery](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples) · [Critique & Redesign](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design) · [Part I](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one) · [Part II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two) · [Part III](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three)
 
-# Data visualization examples
+# Visualization gallery
+### Selected charts and design work
 
-These projects show how I used different charts to communicate a specific comparison and support a story.
+These examples show how I use charts to answer a specific question. For the full narrative and interactive experience, see [my final Shorthand story](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html).
 
-[← Back to portfolio home](https://imsh4ron.github.io/dataviz-portfolio/)
+---
 
-## Employer comparison: filings versus salary
+## 01 · Which employers file for data roles?
 
-In [Is Your Data Job Offer a Good One?](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html), I compare employers' H-1B filing counts with median offered wages. The two measures show that employers with the most filings do not necessarily have the highest median salaries.
+**Filing volume vs. median offered salary**
 
-[View the employer chart on Tableau Public](https://public.tableau.com/views/finalproject_17949784635000/Dashboard1)
+Comparing employer filing counts with their median salaries reveals why the largest number of filings does not necessarily mean the highest compensation.
 
-## Metro comparison: salary and regional prices
+**[Explore the interactive employer chart in Tableau Public](https://public.tableau.com/views/finalproject_17949784635000/Dashboard1)**
 
-The final project also compares median salary with the Bureau of Economic Analysis's Regional Price Parity index. This helps frame why the same nominal salary can mean something different across locations.
+## 02 · How does location change the comparison?
 
-[View the metro comparison and explanation in Part II](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two)
+**Median salary vs. local price levels**
 
-## Role comparison and salary checker
+A higher salary may have less purchasing power in a more expensive metro. My project combines wage filing data with the Bureau of Economic Analysis's Regional Price Parities to give city comparisons more context.
 
-A role comparison contrasts Data Analyst and Data Scientist filings. The interactive salary checker allows readers to choose a metro and role and compare an offer with matching filings. Sample size and data limitations are important parts of interpreting the result.
+![Early metro salary-versus-price comparison sketch](fp1/images/sketch3_cities.png)
 
-[View the role comparison on Tableau Public](https://public.tableau.com/views/finalproject_roles/Roles) · [Try the interactive salary checker in Shorthand](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html)
+*Early design sketch from Part I. See the [final story](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html) for the published presentation.*
 
-## Critique and redesign
+## 03 · Why does job title matter?
 
-In [Critique by Design](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design), I redesigned a visualization about attitudes toward eating different animals, focusing on a clearer comparison and a more readable visual hierarchy.
+**Data Analyst vs. Data Scientist**
 
-## Sources
+Role definitions change which salaries belong in a comparison. Readers should compare offers with similar job titles rather than assume that all data jobs have the same wage distribution.
 
+**[Explore the role chart in Tableau Public](https://public.tableau.com/views/finalproject_roles/Roles)**
+
+## 04 · Can readers compare their own offers?
+
+**From viewing data to using it**
+
+The final section of my story invites readers to choose a metro area, role, and offered salary and compare it with similar LCA wage filings. Matching record counts and limitations help readers interpret the result responsibly.
+
+![Early wireframe of the salary-checker concept](fp1/images/sketch5_interactive.png)
+
+*Early design sketch, not a live tool. [Try the published salary checker in Shorthand](https://carnegiemellon.shorthandstories.com/is-your-data-job-offer-a-good-one/index.html).*
+
+## 05 · Can a small redesign make a chart clearer?
+
+**Critique by Design**
+
+In a separate project, I critiqued a chart about attitudes toward eating different animals and explored how sorting, label placement, and emphasizing a single comparison can improve readability.
+
+![Original Statista visualization about which animals Americans consider wrong to eat](original-statista-octopus.png)
+
+*Original chart: [Statista](https://www.statista.com/chart/30299/us-survey-on-ethics-of-eating-animals/), based on a YouGov survey. See my [full critique, redesign, and image attribution](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design).*
+
+---
+
+## Sources and project context
+
+- [Final project Part I — Concept, datasets, and sketches](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-one)
+- [Final project Part II — Storyboard and user research](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-two)
+- [Final project Part III — Design decisions and references](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three)
 - [U.S. Department of Labor — OFLC disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance)
 - [U.S. Bureau of Economic Analysis — Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)
-- [Final project references and reflections](https://imsh4ron.github.io/dataviz-portfolio/final-project-part-three)
 
-[← Back to portfolio home](https://imsh4ron.github.io/dataviz-portfolio/)
+[← Return to portfolio home](https://imsh4ron.github.io/dataviz-portfolio/)
