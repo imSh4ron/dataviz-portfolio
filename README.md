@@ -25,13 +25,15 @@ Project process:
 
 ## Other course work
 
-### [Critique by Design: Which Animals Do Americans Think Are Wrong to Eat?](critique-by-design)
+Explore the coursework below, or use the navigation bar to jump directly to any page.
+
+### [Critique by Design: Which Animals Do Americans Think Are Wrong to Eat?](https://imsh4ron.github.io/dataviz-portfolio/critique-by-design)
 
 My MakeoverMonday redesign of a Statista chart, including critique, sketch, peer feedback, and a final Tableau visualization.
 
-### [Data visualization examples](dataviz-examples)
+### [Data visualization examples](https://imsh4ron.github.io/dataviz-portfolio/dataviz-examples)
 
-A short guide to visualizations and design choices represented in this portfolio.
+Examples of employer, metro, and role comparisons, with direct links to the published charts and final data story.
 
 ## What I practiced in this course
 
